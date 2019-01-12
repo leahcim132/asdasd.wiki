@@ -1,2 +1,1 @@
-Welcome to the asdasd wiki!
-https://www.dropbox.com/s/aoo698ckvn8wzqi/app-debug.apk?dl=0
+https://www.dropbox.com/s/h8xs25njs8oikh6/app-release.apk?dl=0
